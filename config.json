@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "name": "Network Traffic Anomaly Detection",
+    "version": "1.0.0",
+    "author": "RSK World",
+    "website": "https://rskworld.in",
+    "founder": "Molla Samser",
+    "designer_tester": "Rima Khatun",
+    "contact": {
+      "email": ["help@rskworld.in", "support@rskworld.in"],
+      "phone": "+91 93305 39277",
+      "website": "https://rskworld.in/contact.php"
+    }
+  },
+  "data": {
+    "input_file": "data/sample_network_data.csv",
+    "output_dir": "results",
+    "test_size": 0.2,
+    "random_state": 42
+  },
+  "preprocessing": {
+    "normalize": true,
+    "handle_missing": "mean",
+    "remove_outliers": false
+  },
+  "isolation_forest": {
+    "n_estimators": 100,
+    "contamination": 0.1,
+    "random_state": 42,
+    "max_features": 1.0
+  },
+  "autoencoder": {
+    "encoding_dim": 32,
+    "epochs": 50,
+    "batch_size": 32,
+    "validation_split": 0.2,
+    "learning_rate": 0.001,
+    "threshold_percentile": 95
+  },
+  "visualization": {
+    "save_plots": true,
+    "plot_format": "png",
+    "dpi": 300,
+    "figsize": [12, 8]
+  }
+}
+
